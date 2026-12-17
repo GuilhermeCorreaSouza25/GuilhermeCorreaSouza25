@@ -1,26 +1,52 @@
-<div align="center"> <!-- Cabeçalho Customizado em SVG --> <img src="./assets/header.svg" alt="Guilherme Corrêa Souza" width="100%" />
+<div align="center">
+  <!-- Cabeçalho Customizado em SVG -->
+  <img src="./assets/header.svg" alt="Guilherme Corrêa Souza" width="100%" />
 
-<br />
+  <br /><br />
 
-<!-- Botões de Contato --> <a href="mailto:guilhermecorreasouza@gmail.com" target="\_blank"> <img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /> </a>   <a href="https://www.linkedin.com/in/guilherme-correa-souza-58987011b/" target="\_blank"> <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /> </a>   <a href="https://api.whatsapp.com/send?phone=5531998889540" target="\_blank"> <img src="https://img.shields.io/badge/WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /> </a>   <a href="https://www.instagram.com/guilhermecorreas/"> target="\_blank"> <img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /> </a> </div>
-
-<br />
-
----
-
-<div align="center"> <h3></> Stack Principal</h3> <br /> <a href="https://skillicons.dev"> <img src="https://skillicons.dev/icons?i=react,nodejs,ts,js,vite,html,css,mysql,git&theme=dark" alt="Stack Principal" /> </a> </div>
-
-<br />
-
----
-
-<div align="center"> <h3></> Tecnologias</h3> <br /> <img src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />   <img src="https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=339933" alt="Node.js" />   <img src="https://img.shields.io/badge/Vite-161B22?style=flat-square&logo=vite&logoColor=646CFF" alt="Vite" />   <img src="https://img.shields.io/badge/SQL-161B22?style=flat-square&logo=mysql&logoColor=4479A1" alt="SQL" />   <img src="https://img.shields.io/badge/WordPress-161B22?style=flat-square&logo=wordpress&logoColor=21759B" alt="WordPress" />   <img src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" /> </div>
+  <!-- Botões de Contato -->
+  <a href="mailto:guilhermecorreasouza@gmail.com" target="_blank"><img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://www.linkedin.com/in/guilherme-correa-souza-58987011b/" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://api.whatsapp.com/send?phone=5531998889540" target="_blank"><img src="https://img.shields.io/badge/WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+  <a href="https://www.instagram.com/guilhermecorreas/" target="_blank"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+</div>
 
 <br />
 
 ---
 
-<div align="center"> <h3>📈 Atividade</h3> <br /> <img src="https://streak-stats.demolab.com?user=GuilhermeCorreaSouza25&theme=dark&hide_border=false&background=0D1117&border=21262D&ring=818CF8&fire=38BDF8&currStreakNum=C084FC&sideNums=58A6FF&currStreakLabel=C084FC&sideLabels=E6EDF3&dates=8B949E" alt="GitHub Streak" /> </div>
+<div align="center">
+  <h3>&lt;/&gt; Stack Principal</h3>
+  <br />
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=react,nodejs,ts,js,vite,html,css,mysql,git&theme=dark" alt="Stack Principal" />
+  </a>
+</div>
+
+<br />
+
+---
+
+<div align="center">
+  <h3>&lt;/&gt; Tecnologias</h3>
+  <br />
+  <img src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=339933" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Vite-161B22?style=flat-square&logo=vite&logoColor=646CFF" alt="Vite" />
+  <img src="https://img.shields.io/badge/SQL-161B22?style=flat-square&logo=mysql&logoColor=4479A1" alt="SQL" />
+  <img src="https://img.shields.io/badge/WordPress-161B22?style=flat-square&logo=wordpress&logoColor=21759B" alt="WordPress" />
+  <img src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+</div>
+
+<br />
+
+---
+
+<div align="center">
+  <h3>📈 Atividade</h3>
+  <br />
+  <img src="https://streak-stats.demolab.com?user=GuilhermeCorreaSouza25&theme=dark&hide_border=false&background=0D1117&border=21262D&ring=818CF8&fire=38BDF8&currStreakNum=C084FC&sideNums=58A6FF&currStreakLabel=C084FC&sideLabels=E6EDF3&dates=8B949E" alt="GitHub Streak" />
+</div>
 
 <!-- <h2 align="center">Guilherme Corrêa Souza</h2>
 
